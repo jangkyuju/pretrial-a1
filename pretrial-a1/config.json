@@ -302,7 +302,7 @@
           "id": "ai-use",
           "type": "radio",
           "required": true,
-          "prompt": "How often do you use AI chatbots or assistants (for example ChatGPT, Gemini or Copilot)?",
+          "prompt": "How often do you use AI chatbots or assistants (for example ChatGPT, Claude, Gemini or Copilot)?",
           "options": [
             "Never",
             "Less than once a month",
