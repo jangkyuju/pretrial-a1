@@ -1,0 +1,17 @@
+/*
+ * Question pages (device check and the questions after the cases): one column in the middle of the window, both ways
+ * (2026-12-15, pilot). Taller pages, such as the demographics, start at the top and scroll. The intro pages and the
+ * case screens cover the whole window themselves, so this does not move them.
+ */
+.mantine-AppShell-main.main {
+  justify-content: center;
+}
+
+/* the question, its picture and the Next button share the column */
+.mantine-AppShell-main.main > * {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 820px;
+  margin-left: auto;
+  margin-right: auto;
+}
