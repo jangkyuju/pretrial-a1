@@ -256,7 +256,8 @@
       "baseComponent": "intro-page",
       "parameters": {
         "page": "debrief",
-        "aiMode": "present"
+        "aiMode": "present",
+        "copyVersion": 2
       }
     },
     "instructions-present-rl-lay1": {
@@ -86567,7 +86568,8 @@
       "baseComponent": "intro-page",
       "parameters": {
         "page": "debrief",
-        "aiMode": "absent"
+        "aiMode": "absent",
+        "copyVersion": 2
       }
     },
     "instructions-absent-rl-lay1": {
@@ -105534,7 +105536,8 @@
       "baseComponent": "intro-page",
       "parameters": {
         "page": "debrief",
-        "aiMode": "ondemand"
+        "aiMode": "ondemand",
+        "copyVersion": 2
       }
     },
     "instructions-ondemand-rl-lay1": {
