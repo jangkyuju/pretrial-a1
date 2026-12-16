@@ -307,7 +307,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -405,7 +405,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -503,7 +503,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -601,7 +601,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -699,7 +699,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -797,7 +797,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -895,7 +895,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -993,7 +993,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1091,7 +1091,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1189,7 +1189,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1287,7 +1287,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1385,7 +1385,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1483,7 +1483,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1581,7 +1581,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1679,7 +1679,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1777,7 +1777,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1875,7 +1875,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -1973,7 +1973,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2071,7 +2071,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2169,7 +2169,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2267,7 +2267,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2365,7 +2365,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2463,7 +2463,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -2561,7 +2561,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43459,7 +43459,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43557,7 +43557,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43655,7 +43655,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43753,7 +43753,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43851,7 +43851,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -43949,7 +43949,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44047,7 +44047,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44145,7 +44145,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44243,7 +44243,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44341,7 +44341,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44439,7 +44439,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44537,7 +44537,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44635,7 +44635,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44733,7 +44733,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44831,7 +44831,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -44929,7 +44929,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45027,7 +45027,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45125,7 +45125,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45223,7 +45223,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45321,7 +45321,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45419,7 +45419,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45517,7 +45517,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45615,7 +45615,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -45713,7 +45713,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -86618,7 +86618,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -86713,7 +86713,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -86808,7 +86808,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -86903,7 +86903,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -86998,7 +86998,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87093,7 +87093,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87188,7 +87188,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87283,7 +87283,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87378,7 +87378,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87473,7 +87473,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87568,7 +87568,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87663,7 +87663,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87758,7 +87758,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87853,7 +87853,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -87948,7 +87948,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88043,7 +88043,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88138,7 +88138,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88233,7 +88233,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88328,7 +88328,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88423,7 +88423,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88518,7 +88518,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88613,7 +88613,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88708,7 +88708,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -88803,7 +88803,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96098,7 +96098,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96193,7 +96193,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96288,7 +96288,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96383,7 +96383,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96478,7 +96478,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96573,7 +96573,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96668,7 +96668,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96763,7 +96763,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96858,7 +96858,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -96953,7 +96953,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97048,7 +97048,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97143,7 +97143,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97238,7 +97238,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97333,7 +97333,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97428,7 +97428,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97523,7 +97523,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97618,7 +97618,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97713,7 +97713,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97808,7 +97808,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97903,7 +97903,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -97998,7 +97998,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -98093,7 +98093,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -98188,7 +98188,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -98283,7 +98283,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         }
       }
@@ -105585,7 +105585,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -105683,7 +105683,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -105781,7 +105781,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -105879,7 +105879,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -105977,7 +105977,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106075,7 +106075,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106173,7 +106173,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106271,7 +106271,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106369,7 +106369,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106467,7 +106467,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106565,7 +106565,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106663,7 +106663,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106761,7 +106761,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106859,7 +106859,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -106957,7 +106957,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107055,7 +107055,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107153,7 +107153,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107251,7 +107251,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107349,7 +107349,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107447,7 +107447,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107545,7 +107545,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107643,7 +107643,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107741,7 +107741,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -107839,7 +107839,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -148737,7 +148737,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -148835,7 +148835,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -148933,7 +148933,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149031,7 +149031,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149129,7 +149129,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149227,7 +149227,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149325,7 +149325,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149423,7 +149423,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149521,7 +149521,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149619,7 +149619,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149717,7 +149717,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149815,7 +149815,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -149913,7 +149913,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150011,7 +150011,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150109,7 +150109,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150207,7 +150207,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150305,7 +150305,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150403,7 +150403,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150501,7 +150501,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150599,7 +150599,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150697,7 +150697,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150795,7 +150795,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150893,7 +150893,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
@@ -150991,7 +150991,7 @@
         "caseId": "PX",
         "openOnMount": true,
         "progress": {
-          "n": 1,
+          "n": 20,
           "total": 20
         },
         "aiDetainPct": 30
