@@ -279,7 +279,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay1": {
@@ -374,7 +375,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay2": {
@@ -469,7 +471,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay3": {
@@ -564,7 +567,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay4": {
@@ -659,7 +663,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay5": {
@@ -754,7 +759,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay6": {
@@ -849,7 +855,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay7": {
@@ -944,7 +951,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay8": {
@@ -1039,7 +1047,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay9": {
@@ -1134,7 +1143,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay10": {
@@ -1229,7 +1239,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay11": {
@@ -1324,7 +1335,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay12": {
@@ -1419,7 +1431,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay13": {
@@ -1514,7 +1527,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay14": {
@@ -1609,7 +1623,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay15": {
@@ -1704,7 +1719,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay16": {
@@ -1799,7 +1815,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay17": {
@@ -1894,7 +1911,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay18": {
@@ -1989,7 +2007,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay19": {
@@ -2084,7 +2103,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay20": {
@@ -2179,7 +2199,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay21": {
@@ -2274,7 +2295,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay22": {
@@ -2369,7 +2391,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay23": {
@@ -2464,7 +2487,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rl-lay24": {
@@ -43359,7 +43383,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay1": {
@@ -43454,7 +43479,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay2": {
@@ -43549,7 +43575,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay3": {
@@ -43644,7 +43671,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay4": {
@@ -43739,7 +43767,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay5": {
@@ -43834,7 +43863,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay6": {
@@ -43929,7 +43959,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay7": {
@@ -44024,7 +44055,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay8": {
@@ -44119,7 +44151,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay9": {
@@ -44214,7 +44247,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay10": {
@@ -44309,7 +44343,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay11": {
@@ -44404,7 +44439,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay12": {
@@ -44499,7 +44535,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay13": {
@@ -44594,7 +44631,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay14": {
@@ -44689,7 +44727,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay15": {
@@ -44784,7 +44823,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay16": {
@@ -44879,7 +44919,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay17": {
@@ -44974,7 +45015,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay18": {
@@ -45069,7 +45111,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay19": {
@@ -45164,7 +45207,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay20": {
@@ -45259,7 +45303,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay21": {
@@ -45354,7 +45399,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay22": {
@@ -45449,7 +45495,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay23": {
@@ -45544,7 +45591,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-present-rr-lay24": {
@@ -86446,7 +86494,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay1": {
@@ -86538,7 +86587,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay2": {
@@ -86630,7 +86680,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay3": {
@@ -86722,7 +86773,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay4": {
@@ -86814,7 +86866,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay5": {
@@ -86906,7 +86959,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay6": {
@@ -86998,7 +87052,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay7": {
@@ -87090,7 +87145,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay8": {
@@ -87182,7 +87238,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay9": {
@@ -87274,7 +87331,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay10": {
@@ -87366,7 +87424,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay11": {
@@ -87458,7 +87517,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay12": {
@@ -87550,7 +87610,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay13": {
@@ -87642,7 +87703,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay14": {
@@ -87734,7 +87796,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay15": {
@@ -87826,7 +87889,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay16": {
@@ -87918,7 +87982,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay17": {
@@ -88010,7 +88075,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay18": {
@@ -88102,7 +88168,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay19": {
@@ -88194,7 +88261,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay20": {
@@ -88286,7 +88354,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay21": {
@@ -88378,7 +88447,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay22": {
@@ -88470,7 +88540,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay23": {
@@ -88562,7 +88633,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rl-lay24": {
@@ -95854,7 +95926,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay1": {
@@ -95946,7 +96019,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay2": {
@@ -96038,7 +96112,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay3": {
@@ -96130,7 +96205,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay4": {
@@ -96222,7 +96298,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay5": {
@@ -96314,7 +96391,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay6": {
@@ -96406,7 +96484,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay7": {
@@ -96498,7 +96577,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay8": {
@@ -96590,7 +96670,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay9": {
@@ -96682,7 +96763,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay10": {
@@ -96774,7 +96856,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay11": {
@@ -96866,7 +96949,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay12": {
@@ -96958,7 +97042,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay13": {
@@ -97050,7 +97135,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay14": {
@@ -97142,7 +97228,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay15": {
@@ -97234,7 +97321,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay16": {
@@ -97326,7 +97414,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay17": {
@@ -97418,7 +97507,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay18": {
@@ -97510,7 +97600,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay19": {
@@ -97602,7 +97693,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay20": {
@@ -97694,7 +97786,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay21": {
@@ -97786,7 +97879,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay22": {
@@ -97878,7 +97972,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay23": {
@@ -97970,7 +98065,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-absent-rr-lay24": {
@@ -105269,7 +105365,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay1": {
@@ -105364,7 +105461,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay2": {
@@ -105459,7 +105557,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay3": {
@@ -105554,7 +105653,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay4": {
@@ -105649,7 +105749,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay5": {
@@ -105744,7 +105845,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay6": {
@@ -105839,7 +105941,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay7": {
@@ -105934,7 +106037,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay8": {
@@ -106029,7 +106133,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay9": {
@@ -106124,7 +106229,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay10": {
@@ -106219,7 +106325,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay11": {
@@ -106314,7 +106421,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay12": {
@@ -106409,7 +106517,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay13": {
@@ -106504,7 +106613,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay14": {
@@ -106599,7 +106709,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay15": {
@@ -106694,7 +106805,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay16": {
@@ -106789,7 +106901,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay17": {
@@ -106884,7 +106997,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay18": {
@@ -106979,7 +107093,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay19": {
@@ -107074,7 +107189,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay20": {
@@ -107169,7 +107285,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay21": {
@@ -107264,7 +107381,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay22": {
@@ -107359,7 +107477,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay23": {
@@ -107454,7 +107573,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rl-lay24": {
@@ -148349,7 +148469,8 @@
           "age",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay1": {
@@ -148444,7 +148565,8 @@
           "age",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay2": {
@@ -148539,7 +148661,8 @@
           "degree",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay3": {
@@ -148634,7 +148757,8 @@
           "degree",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay4": {
@@ -148729,7 +148853,8 @@
           "juv",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay5": {
@@ -148824,7 +148949,8 @@
           "juv",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay6": {
@@ -148919,7 +149045,8 @@
           "priors",
           "degree",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay7": {
@@ -149014,7 +149141,8 @@
           "priors",
           "juv",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay8": {
@@ -149109,7 +149237,8 @@
           "degree",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay9": {
@@ -149204,7 +149333,8 @@
           "degree",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay10": {
@@ -149299,7 +149429,8 @@
           "juv",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay11": {
@@ -149394,7 +149525,8 @@
           "juv",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay12": {
@@ -149489,7 +149621,8 @@
           "priors",
           "age",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay13": {
@@ -149584,7 +149717,8 @@
           "priors",
           "juv",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay14": {
@@ -149679,7 +149813,8 @@
           "age",
           "priors",
           "juv"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay15": {
@@ -149774,7 +149909,8 @@
           "age",
           "juv",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay16": {
@@ -149869,7 +150005,8 @@
           "juv",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay17": {
@@ -149964,7 +150101,8 @@
           "juv",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay18": {
@@ -150059,7 +150197,8 @@
           "priors",
           "age",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay19": {
@@ -150154,7 +150293,8 @@
           "priors",
           "degree",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay20": {
@@ -150249,7 +150389,8 @@
           "age",
           "priors",
           "degree"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay21": {
@@ -150344,7 +150485,8 @@
           "age",
           "degree",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay22": {
@@ -150439,7 +150581,8 @@
           "degree",
           "priors",
           "age"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay23": {
@@ -150534,7 +150677,8 @@
           "degree",
           "age",
           "priors"
-        ]
+        ],
+        "copyVersion": 2
       }
     },
     "complexity-ondemand-rr-lay24": {
