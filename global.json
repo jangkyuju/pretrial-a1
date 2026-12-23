@@ -1,15 +1,11 @@
 {
   "$schema": "https://raw.githubusercontent.com/revisit-studies/study/v2.4.4/src/parser/GlobalConfigSchema.json",
   "configsList": [
-    "pretrial-a1",
-    "pretrial-a1-tutorial"
+    "pretrial-a1"
   ],
   "configs": {
     "pretrial-a1": {
       "path": "pretrial-a1/config.json"
-    },
-    "pretrial-a1-tutorial": {
-      "path": "pretrial-a1-tutorial/config.json"
     }
   }
 }
